@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="944" viewBox="0 0 260 236" fill="none">
+  <ellipse cx="130" cy="214" rx="46" ry="7" fill="#006764" fill-opacity="0.14" />
+  <line x1="130" y1="42" x2="130" y2="210" stroke="#006764" stroke-width="6" stroke-linecap="round" />
+
+  <path d="M130 10C121.163 10 114 17.1634 114 26C114 35.8 126.9 48.2 128.8 50.1C129.46 50.74 130.54 50.74 131.2 50.1C133.1 48.2 146 35.8 146 26C146 17.1634 138.837 10 130 10Z" fill="#006764" />
+  <circle cx="130" cy="26" r="6" fill="#FFFFFF" />
+  <circle cx="130" cy="26" r="2.8" fill="#15A19C" />
+
+  <g transform="rotate(-6, 130, 86)">
+    <path d="M52 60C52 56.6863 54.6863 54 58 54H180.2C182.05 54 183.8 54.86 184.93 56.33L210 86L184.93 115.67C183.8 117.14 182.05 118 180.2 118H58C54.6863 118 52 115.314 52 112V60Z" fill="#000000" fill-opacity="0.16" transform="translate(2, 5)" />
+    <path d="M52 60C52 56.6863 54.6863 54 58 54H180.2C182.05 54 183.8 54.86 184.93 56.33L210 86L184.93 115.67C183.8 117.14 182.05 118 180.2 118H58C54.6863 118 52 115.314 52 112V60Z" fill="#FFFFFF" stroke="#006764" stroke-width="3" />
+    <circle cx="76" cy="86" r="7" fill="#FFF2EC" />
+    <circle cx="76" cy="86" r="3.5" fill="#924621" />
+    <text x="136" y="93" text-anchor="middle" fill="#0C1B33" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="1.2">PERDU</text>
+  </g>
+
+  <g transform="rotate(5, 130, 154)">
+    <path d="M208 128C208 124.686 205.314 122 202 122H79.8C77.95 122 76.2 122.86 75.07 124.33L50 154L75.07 183.67C76.2 185.14 77.95 186 79.8 186H202C205.314 186 208 183.314 208 180V128Z" fill="#000000" fill-opacity="0.16" transform="translate(2, 5)" />
+    <path d="M208 128C208 124.686 205.314 122 202 122H79.8C77.95 122 76.2 122.86 75.07 124.33L50 154L75.07 183.67C76.2 185.14 77.95 186 79.8 186H202C205.314 186 208 183.314 208 180V128Z" fill="#E7F9F1" stroke="#006C49" stroke-width="3" />
+    <circle cx="182" cy="154" r="7" fill="#6CF8BB" />
+    <path d="M178.8 154L181 156.2L185.4 151.8" stroke="#005236" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="122" y="161" text-anchor="middle" fill="#005236" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="1">TROUVÉ</text>
+  </g>
+</svg>
